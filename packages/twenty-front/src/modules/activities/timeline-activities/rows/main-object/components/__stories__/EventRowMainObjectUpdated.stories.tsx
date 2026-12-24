@@ -19,7 +19,7 @@ const meta: Meta<typeof EventRowMainObjectUpdated> = {
         diff: {
           jobTitle: {
             after: 'mock job title',
-            before: '',
+            before: 'previous mock job title',
           },
           linkedinLink: {
             after: {
